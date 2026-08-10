@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Pac-Dessert1436",
+  "classifications": [
+    "WinForms",
+    "GSharp"
+  ],
+  "name": "G# WinForms Template",
+  "identity": "PacDessert1436.GSharpWinFormsTemplate",
+  "shortName": "gsharp-winforms",
+  "tags": {
+    "language": "GSharp",
+    "type": "project"
+  },
+  "sourceName": "GSharpWinFormsTemplate",
+  "preferNameDirectory": true,
+  "sources": [
+    {
+      "modifiers": [
+        {
+          "exclude": [
+            ".vs/**/*",
+            "bin/**/*",
+            "obj/**/*",
+            ".gitignore",
+            "README.md",
+            ".template.config/**/*",
+            "LICENSE"
+          ]
+        }
+      ]
+    }
+  ]
+}
