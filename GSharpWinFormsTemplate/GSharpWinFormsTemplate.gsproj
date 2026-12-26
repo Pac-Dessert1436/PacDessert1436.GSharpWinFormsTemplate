@@ -1,4 +1,4 @@
-<Project Sdk="Gsharp.NET.Sdk/0.3.362">
+<Project Sdk="Gsharp.NET.Sdk/0.6.174">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>

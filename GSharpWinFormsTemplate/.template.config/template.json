@@ -6,7 +6,7 @@
     "GSharp"
   ],
   "name": "G# WinForms Template",
-  "identity": "PacDessert1436.GSharpWinFormsTemplate",
+  "identity": "PacDessert1436.GSharp.WinFormsTemplate",
   "shortName": "gsharp-winforms",
   "tags": {
     "language": "GSharp",
@@ -24,7 +24,7 @@
             "obj/**/*",
             ".gitignore",
             "README.md",
-            ".template.config/**/*",
+            "*.lscache",
             "LICENSE"
           ]
         }

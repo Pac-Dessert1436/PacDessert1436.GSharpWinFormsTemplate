@@ -1,4 +1,3 @@
-// file: frmMain.gs
 package GSharpWinFormsTemplate
 
 import System.Drawing
