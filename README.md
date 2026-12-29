@@ -3,6 +3,8 @@
 ## Overview
 A lightweight G# WinForms template for quickly spinning up new Windows Forms projects. This template includes a simple counter demo to get you started with G# WinForms development, and requires [.NET 10.0](https://dotnet.microsoft.com/download/dotnet/10.0) or later.
 
+> **New in v1.0.1**: Implemented the `Dispose` method for proper resource cleanup.
+
 ## Installation
 - Install the template from NuGet:
 ```bash

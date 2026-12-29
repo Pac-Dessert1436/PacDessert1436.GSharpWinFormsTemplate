@@ -47,4 +47,13 @@ Click to increment the counter.`
         _count++
         lblCount.Text = "You clicked ${_count} time(s)"
     }
+
+    protected override func Dispose(disposing Boolean) void {
+        if disposing {
+            lblPrompt.Dispose()
+            lblCount.Dispose()
+            _button.Dispose()
+        }
+        base.Dispose(disposing)
+    }
 }
